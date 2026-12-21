@@ -83,9 +83,20 @@ main{display:block}.intro{padding-block:clamp(70px,13vw,150px);display:grid;grid
 </section>
 <section class="more shell" id="projects" aria-labelledby="projects-heading">
 <div class="quick-head"><div><p class="eyebrow">Selected projects</p><h2 id="projects-heading">What I built.</h2></div><p>Experiments in making business workflows and everyday comparisons easier.</p></div>
-<article class="entry" id="elevatecrm"><div><p class="eyebrow">Java · Spring Boot · MongoDB</p><h3>ElevateCRM</h3><p class="where">Related CRM/ERP project</p></div><div><p class="case-lead">A hands-on example of the lead-to-invoice workflow described in my agency experience.</p><ul><li>Built lead-to-client conversion, project tracking and invoice processing in the same system, with role-based access for different users.</li></ul></div></article>
-<article class="entry"><div><p class="eyebrow">Java · Spring Boot</p><h3>FareFusion</h3></div><ul>
-<li>Built a backend to compare ride prices and travel times across Ola, Uber and Rapido.</li><li>Used Jackson to put different API responses into a common format. Ran 50+ test cases, including API errors.</li></ul></article>
+<article class="entry" id="elevatecrm"><div><p class="eyebrow">Java 17 · Spring Boot 3 · MongoDB</p><h3>ElevateCRM</h3><p class="where">CRM/ERP backend</p></div><div class="role-copy">
+<p class="case-lead">I built a backend that takes a prospect from the first lead through client onboarding, project delivery and invoicing, without entering the same client details again at each step.</p>
+<ul>
+<li><strong>Leads and clients:</strong> Built a conversion flow that turns a won lead into a client record or links it to an existing one, then keeps the link on the original lead.</li>
+<li><strong>Projects and team:</strong> Built workflows to manage users, keep client records organised, and track projects and their status in the same system.</li>
+<li><strong>Invoices:</strong> Built itemised invoices with tax calculations and status tracking from draft through payment.</li>
+<li><strong>Access:</strong> Used Spring Security for sign-in, roles and permissions. The backend returns menu items based on what each user is allowed to access.</li>
+<li><strong>API design:</strong> Separated API request and response formats from the database models, validated incoming data and made error responses consistent across modules.</li>
+</ul>
+<details class="work-detail"><summary>Example: how I tested lead conversion</summary><p>I checked that a won lead saved as converted with the right client ID and timestamp. I also tested the failure path: if the lead couldn’t be saved, the flow cleaned up the newly created client record.</p></details>
+</div></article>
+<article class="entry" id="farefusion"><div><p class="eyebrow">Java · Spring Boot · Jackson</p><h3>FareFusion</h3><p class="where">Ride comparison backend</p></div><div class="role-copy">
+<p class="case-lead">I built a backend to compare ride prices and estimated travel times across Ola, Uber and Rapido in one view.</p>
+<ul><li>Used Jackson to translate different provider responses into a common format, so prices and travel times could be compared side by side.</li><li>Ran 50+ test cases and worked on handling API errors and traffic spikes.</li></ul></div></article>
 </section>
 <section class="more shell" id="about" aria-labelledby="background-heading">
 <div class="quick-head"><div><p class="eyebrow">Background</p><h2 id="background-heading">A little more.</h2></div></div>
